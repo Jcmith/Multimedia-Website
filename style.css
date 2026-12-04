@@ -1,0 +1,33 @@
+h1
+
+{
+
+font: 26px calibri, sans-serif;
+
+color : black;
+
+background : rgb(220, 220, 220);
+
+border : 5px solid black;
+
+padding : 20px;
+
+width : 550px;
+
+border-radius: 15px;
+
+}
+
+h2
+
+{
+
+position:relative;
+
+top:-460px;
+
+left:625px;
+
+
+
+}
