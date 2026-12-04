@@ -1,0 +1,1 @@
+This is a basic html webpage project created in Year 1 as an assignment. It features five different pages that all link to each other - A landing/ homepage, a video page, personal page, a portfolio page and a game/ animation page. 
